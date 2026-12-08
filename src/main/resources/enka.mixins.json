@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.enka.visuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftClientMixin",
+    "HeldItemRendererMixin",
+    "LivingEntityMixin",
+    "GameRendererMixin",
+    "FogRendererMixin",
+    "SkyRenderingMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

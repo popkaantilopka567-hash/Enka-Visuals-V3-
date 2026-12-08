@@ -1,0 +1,53 @@
+{
+  "ui.hover": {
+    "sounds": [
+      {
+        "name": "enka:ui/hover",
+        "stream": false
+      }
+    ]
+  },
+  "ui.click": {
+    "sounds": [
+      {
+        "name": "enka:ui/click",
+        "stream": false
+      }
+    ]
+  },
+  "kill.chime": {
+    "sounds": [
+      "enka:kill/chime"
+    ]
+  },
+  "kill.bell": {
+    "sounds": [
+      "enka:kill/bell"
+    ]
+  },
+  "kill.pop": {
+    "sounds": [
+      "enka:kill/pop"
+    ]
+  },
+  "kill.glass": {
+    "sounds": [
+      "enka:kill/glass"
+    ]
+  },
+  "crit.ding": {
+    "sounds": [
+      "enka:crit/ding"
+    ]
+  },
+  "crit.slash": {
+    "sounds": [
+      "enka:crit/slash"
+    ]
+  },
+  "crit.spark": {
+    "sounds": [
+      "enka:crit/spark"
+    ]
+  }
+}

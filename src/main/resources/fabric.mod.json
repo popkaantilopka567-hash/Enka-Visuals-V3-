@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "enka",
+  "version": "${version}",
+  "name": "Enka Visuals",
+  "description": "Легитные PVP-визуалы в стиле liquid glass / Aero. Только клиент: ничего не отправляет на сервер.",
+  "authors": ["Enka"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/enka/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.enka.visuals.EnkaVisuals"]
+  },
+  "mixins": ["enka.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
